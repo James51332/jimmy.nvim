@@ -22,6 +22,7 @@ return {
       'pyright',
       'ts_ls',
       'wgsl_analyzer',
+      'cssls',
     },
   },
   keys = {
